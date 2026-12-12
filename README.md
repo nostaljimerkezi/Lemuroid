@@ -1,23 +1,25 @@
-# Lemuroid
+# NostaljiEmu
 
 [<img src="https://fdroid.gitlab.io/artwork/badge/get-it-on.png"
-     alt="Get it on F-Droid"
+     alt="F-Droid'dan indirin"
      height="80">](https://f-droid.org/packages/com.swordfish.lemuroid/)
 [<img src="https://play.google.com/intl/en_us/badges/images/generic/en-play-badge.png"
-     alt="Get it on Google Play"
+     alt="Google Play'den indirin"
      height="80">](https://play.google.com/store/apps/details?id=com.swordfish.lemuroid)
 
-## Description
+## Açıklama
 
-Lemuroid is an open-source emulation project for Android based on Libretro. Its main goal is ease of use, good Android integration and a great user experience.
+NostaljiEmu, Libretro tabanlı, Android için açık kaynaklı bir emülatör projesidir. Temel amacı kullanım kolaylığı, Android ile iyi bir bütünleşme ve keyifli bir kullanıcı deneyimi sunmaktır.
 
-It originated from a rib of [Retrograde](https://github.com/retrograde/retrograde-android), but graduated to a standalone project integrating [LibretroDroid](https://github.com/Swordfish90/LibretroDroid).
+NostaljiEmu, [Nostalji Merkezi](https://nostaljimerkezi.com.tr) tarafından yapılmıştır.
 
-|Screen 1|Screen 2|Screen 3|
+[Retrograde](https://github.com/retrograde/retrograde-android) projesinden doğmuş, [LibretroDroid](https://github.com/Swordfish90/LibretroDroid) entegrasyonuyla bağımsız bir projeye dönüşmüştür.
+
+|Ekran 1|Ekran 2|Ekran 3|
 |---|---|---|
-|![Screen1](https://github.com/Swordfish90/Lemuroid/blob/master/fastlane/metadata/android/en-US/images/phoneScreenshots/1.jpg)|![Screen2](https://github.com/Swordfish90/Lemuroid/blob/master/fastlane/metadata/android/en-US/images/phoneScreenshots/2.jpg)|![Screen3](https://github.com/Swordfish90/Lemuroid/blob/master/fastlane/metadata/android/en-US/images/phoneScreenshots/3.jpg)|
+|![Ekran 1](https://github.com/Swordfish90/Lemuroid/blob/master/fastlane/metadata/android/en-US/images/phoneScreenshots/1.jpg)|![Ekran 2](https://github.com/Swordfish90/Lemuroid/blob/master/fastlane/metadata/android/en-US/images/phoneScreenshots/2.jpg)|![Ekran 3](https://github.com/Swordfish90/Lemuroid/blob/master/fastlane/metadata/android/en-US/images/phoneScreenshots/3.jpg)|
 
-### Supported Systems:
+### Desteklenen sistemler
 - Atari 2600 (A26) ([stella](https://docs.libretro.com/library/stella/))
 - Atari 7800 (A78) ([prosystem](https://docs.libretro.com/library/prosystem/))
 - Atari Lynx (Lynx) ([handy](https://docs.libretro.com/library/handy/))
@@ -42,20 +44,20 @@ It originated from a rib of [Retrograde](https://github.com/retrograde/retrograd
 - WonderSwan Color (WSC) ([beetle_cygne](https://docs.libretro.com/library/beetle_cygne/))
 - Nintendo 3DS (3DS) ([citra](https://docs.libretro.com/library/citra/))
 
-### Features:
-- Android TV support
-- Automatically save and restore game states.
-- ROMs scanning and indexing
-- Optimized touch controls
-- Quick save/load
-- Support for Zipped ROMs
-- Display simulation (LCD/CRT)
-- Gamepad support
-- Local multiplayer
-- Tilt input
-- Customizable touch controls (size and position)
-- Cloud save sync
-- HD mode
+### Özellikler
+- Android TV desteği
+- Oyun durumlarını otomatik kaydetme ve geri yükleme
+- ROM tarama ve kitaplık oluşturma
+- İyileştirilmiş dokunmatik kontroller
+- Hızlı kaydetme/yükleme
+- ZIP içindeki ROM dosyalarını destekleme
+- Görüntü simülasyonu (LCD/CRT)
+- Gamepad desteği
+- Yerel çok oyunculu oyun
+- Eğim sensörü girişi
+- Özelleştirilebilir dokunmatik kontroller (boyut ve konum)
+- Bulut kayıt eşitleme
+- HD modu
 
-### Languages:
-You can help translate Lemuroid in your native language by going here: https://crowdin.com/project/lemuroid
+### Çeviri
+NostaljiEmu'nun çevirisine katkıda bulunmak için: https://crowdin.com/project/lemuroid

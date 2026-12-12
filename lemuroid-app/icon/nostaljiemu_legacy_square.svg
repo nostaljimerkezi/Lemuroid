@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="108" height="108" viewBox="0 0 108 108">
+  <defs>
+    <clipPath id="icon-shape">
+      <rect x="2" y="2" width="104" height="104" rx="9"/>
+    </clipPath>
+  </defs>
+  <image href="nostaljiemu_logo.svg" width="108" height="108" clip-path="url(#icon-shape)"/>
+</svg>

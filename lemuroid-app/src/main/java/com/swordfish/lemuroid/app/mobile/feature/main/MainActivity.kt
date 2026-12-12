@@ -371,6 +371,7 @@ class MainActivity : RetrogradeComponentActivity(), BusyActivity {
 
                         getString(R.string.lemuroid_help_content)
                             .replace("\$SYSTEMS", systemFolders)
+                            .plus("<br/><br/>${getString(R.string.app_made_by)}")
                     }
 
                 AlertDialog(

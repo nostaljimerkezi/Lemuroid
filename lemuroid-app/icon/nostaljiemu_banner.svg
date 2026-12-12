@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="180" viewBox="0 0 320 180">
+  <rect width="320" height="180" fill="#171426"/>
+  <image href="nostaljiemu_logo.svg" x="0" y="0" width="180" height="180"/>
+  <text x="153" y="101" fill="#ffe5aa" font-family="DejaVu Sans, sans-serif" font-size="21">NostaljiEmu</text>
+  <text x="155" y="122" fill="#ffe5aa" font-family="DejaVu Sans, sans-serif" font-size="10">nostaljimerkezi.com.tr</text>
+</svg>

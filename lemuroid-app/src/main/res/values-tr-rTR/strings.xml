@@ -62,6 +62,7 @@
     <string name="settings_title_enable_rumble">Titreşim</string>
     <string name="settings_description_enable_rumble">Destekleyen oyunlar ve kontrolcülerde titreşimi aç</string>
     <string name="settings_title_enable_device_rumble">Cihaz titreşimi</string>
+    <string name="settings_title_viewport_alignment">Görüntü alanı hizalaması</string>
     <string name="settings_description_enable_device_rumble">Kontrolcü bağlı değilken cihazı titret</string>
     <string name="reset_settings_warning_message_title">Emin misiniz?</string>
     <string name="reset_settings_warning_message_description">NostaljiEmu fabrika ayarlarına sıfırlanacak. Kayıtlar ve durumlar korunacak.</string>
@@ -78,6 +79,11 @@
     <string name="settings_save_sync_include_states_description">Daha uygun, ama ağır ve daha az güvenilir. Hangi çekirdekleri/sistemleri eşitlemek istediğinizi seçin</string>
     <string name="game_context_menu_add_to_favorites">Favorilere Ekle</string>
     <string name="game_context_menu_remove_from_favorites">Favorilerden Kaldır</string>
+    <string name="game_context_menu_add_custom_name">Özel ad ekle</string>
+    <string name="game_context_menu_remove_custom_name">Özel adı kaldır</string>
+    <string name="game_context_menu_add_custom_artwork">Özel görsel ekle</string>
+    <string name="game_context_menu_remove_custom_artwork">Özel görseli kaldır</string>
+    <string name="game_context_menu_custom_name_dialog_title">Özel ad belirle</string>
     <string name="game_context_menu_resume">Devam Et</string>
     <string name="game_context_menu_restart">Yeniden Başlat</string>
     <string name="game_context_menu_create_shortcut">Ana Ekrana Sabitle</string>
@@ -155,6 +161,8 @@
     <string name="tv_game_message_missing_gamepad">Gamepad\'ler oynamak için gerekli. Lütfen birini bağlayın.</string>
     <string name="game_edit_touch_controls_error_not_visible">Dokunma kontrollerinizi düzenlemek için pad\'in bağlantısını kesin</string>
     <string name="game_interactory_busy">çalışmakta olan işlemlerin bitmesini bekleyin!</string>
+    <string name="game_interactor_notification_permission_required">Devam etmek için Ana Sayfa bölümünden bildirimleri etkinleştirin</string>
+    <string name="game_process_another_game_running">Başka bir oyun başlatmadan önce mevcut oyunu kapatın</string>
     <string name="mobile_settings_help">Yardım</string>
     <string name="mobile_settings_support">Destek</string>
     <string name="lemuroid_help_content"><![CDATA[        <b>&#8226;NostaljiEmu\'yu nasıl kullanırım?</b><br/>
@@ -185,4 +193,7 @@ $SYSTEMS.
     <string name="tilt_configuration_buttons_l_r">L - R</string>
     <string name="tilt_configuration_buttons_l1_r1">L1 - R1</string>
     <string name="tilt_configuration_buttons_l2_r2">L2 - R2</string>
+    <string name="viewport_alignment_names_top">Üst</string>
+    <string name="viewport_alignment_names_center">Orta</string>
+    <string name="viewport_alignment_names_bottom">Alt</string>
 </resources>

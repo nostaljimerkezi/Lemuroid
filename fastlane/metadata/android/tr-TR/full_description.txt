@@ -1,0 +1,51 @@
+NostaljiEmu, Libretro tabanlı, telefonlardan televizyonlara kadar pek çok Android cihazda çalışmak üzere tasarlanmış açık kaynaklı bir emülatördür. Kullanımı kolaydır, Android ile iyi bütünleşir, tamamen ücretsizdir ve reklam içermez.
+
+nostaljimerkezi.com.tr (Nostalji Merkezi) tarafından yapılmıştır.
+
+
+Desteklenen sistemler:
+
+- Atari 2600 (A26)
+- Atari 7800 (A78)
+- Atari Lynx (Lynx)
+- Nintendo (NES)
+- Super Nintendo (SNES)
+- Game Boy (GB)
+- Game Boy Color (GBC)
+- Game Boy Advance (GBA)
+- Sega Genesis (Mega Drive)
+- Sega CD (Mega CD)
+- Sega Master System (SMS)
+- Sega Game Gear (GG)
+- Nintendo 64 (N64)
+- PlayStation (PSX)
+- PlayStation Portable (PSP)
+- FinalBurn Neo (Arcade)
+- Nintendo DS (NDS)
+- NEC PC Engine (PCE)
+- Neo Geo Pocket (NGP)
+- Neo Geo Pocket Color (NGC)
+- WonderSwan (WS)
+- WonderSwan Color (WSC)
+- Nintendo 3DS (3DS)
+
+
+Özellikler:
+
+- Oyun durumlarını otomatik kaydetme ve geri yükleme
+- ROM tarama ve kitaplık oluşturma
+- İyileştirilmiş dokunmatik kontroller
+- Hızlı kaydetme/yükleme yuvaları
+- ZIP içindeki ROM dosyalarını destekleme
+- Görüntü simülasyonu (LCD/CRT)
+- İleri sarma
+- Gamepad desteği
+- Eğim sensörünü analog çubuk olarak kullanma
+- Dokunmatik kontrolleri özelleştirme (boyut ve konum)
+- Bulut kayıt eşitleme
+- Reklamsız kullanım
+- Yerel çok oyunculu oyun (aynı cihaza birden fazla gamepad bağlayın)
+
+Her cihaz her konsolu emüle edemez. PSP, DS ve 3DS gibi yeni sistemler için güçlü bir cihaz gerekir.
+
+Bu uygulama oyun içermez. Yasal olarak sahip olduğunuz ROM dosyalarını kendiniz sağlamalısınız.

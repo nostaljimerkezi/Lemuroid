@@ -1,0 +1,30 @@
+name: Build NostaljiEmu APK
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [ "master", "main" ]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout NostaljiEmu code
+        uses: actions/checkout@v4
+        with:
+          submodules: true
+
+      - name: Set up JDK 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+
+      - name: Build NostaljiEmu Debug APK
+        run: ./gradlew assembleDebug
+
+      - name: Upload NostaljiEmu APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: nostaljiemu-apk
+          path: "**/*.apk"
